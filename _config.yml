@@ -3,7 +3,7 @@ description: Sensor and Parts documentation site for ENG 03.
 theme: just-the-docs
 
 url: https://blhuynh729.github.io
-baseurl: ""
+baseurl: "/ENG03_old_site"
 
 aux_links:
   Template Repository: https://github.com/just-the-docs/just-the-docs-template
